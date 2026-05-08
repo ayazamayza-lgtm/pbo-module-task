@@ -1,0 +1,14 @@
+C:\Users\user\Documents\PBO\GUI1\sistem sekolah PR\sistem sekolah PR\bin\Debug\net10.0\sistem sekolah PR.exe
+C:\Users\user\Documents\PBO\GUI1\sistem sekolah PR\sistem sekolah PR\bin\Debug\net10.0\sistem sekolah PR.deps.json
+C:\Users\user\Documents\PBO\GUI1\sistem sekolah PR\sistem sekolah PR\bin\Debug\net10.0\sistem sekolah PR.runtimeconfig.json
+C:\Users\user\Documents\PBO\GUI1\sistem sekolah PR\sistem sekolah PR\bin\Debug\net10.0\sistem sekolah PR.dll
+C:\Users\user\Documents\PBO\GUI1\sistem sekolah PR\sistem sekolah PR\bin\Debug\net10.0\sistem sekolah PR.pdb
+C:\Users\user\Documents\PBO\GUI1\sistem sekolah PR\sistem sekolah PR\obj\Debug\net10.0\sistem sekolah PR.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\PBO\GUI1\sistem sekolah PR\sistem sekolah PR\obj\Debug\net10.0\sistem sekolah PR.AssemblyInfoInputs.cache
+C:\Users\user\Documents\PBO\GUI1\sistem sekolah PR\sistem sekolah PR\obj\Debug\net10.0\sistem sekolah PR.AssemblyInfo.cs
+C:\Users\user\Documents\PBO\GUI1\sistem sekolah PR\sistem sekolah PR\obj\Debug\net10.0\sistem sekolah PR.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\PBO\GUI1\sistem sekolah PR\sistem sekolah PR\obj\Debug\net10.0\sistem sekolah PR.dll
+C:\Users\user\Documents\PBO\GUI1\sistem sekolah PR\sistem sekolah PR\obj\Debug\net10.0\refint\sistem sekolah PR.dll
+C:\Users\user\Documents\PBO\GUI1\sistem sekolah PR\sistem sekolah PR\obj\Debug\net10.0\sistem sekolah PR.pdb
+C:\Users\user\Documents\PBO\GUI1\sistem sekolah PR\sistem sekolah PR\obj\Debug\net10.0\sistem sekolah PR.genruntimeconfig.cache
+C:\Users\user\Documents\PBO\GUI1\sistem sekolah PR\sistem sekolah PR\obj\Debug\net10.0\ref\sistem sekolah PR.dll

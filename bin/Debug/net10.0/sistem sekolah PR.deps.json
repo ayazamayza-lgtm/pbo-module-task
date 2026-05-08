@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "sistem sekolah PR/1.0.0": {
+        "runtime": {
+          "sistem sekolah PR.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "sistem sekolah PR/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
